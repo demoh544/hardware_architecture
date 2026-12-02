@@ -2,14 +2,17 @@
 ![](/images/homework/homework.png)
 
 ### Задание 1
-X = 4 
+X = 4
+
 $$ \overline{(X < 5)} \vee (X < 3) \wedge (\overline{(X < 2)} \vee (X < 1)) $$ 
 
 ![](/images/homework/№1.png)
 
 ### Задание 3
-Делаем таблицу истинности из выражения 
+Делаем таблицу истинности из выражения
+
 $$ X \to (Y \vee Z) \vee ((\overline{X} \to Y) \vee Z) $$
+
 - Сама таблица
 
 ![](/images/homework/excel1.png)
@@ -34,6 +37,7 @@ $$ X \to (Y \vee Z) \vee ((\overline{X} \to Y) \vee Z) $$
 
 ![](/images/homework/excel6.png)
 ### Задание 4
+
 $$ \overline{(\overline{A} \wedge B)} \wedge \overline{(\overline{B} \wedge A)} $$
 
 ![](/images/homework/№4.png)
