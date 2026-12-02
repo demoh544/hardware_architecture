@@ -36,6 +36,6 @@ $$ X \to (Y \vee Z) \vee ((\overline{X} \to Y) \vee Z) $$
 ### Задание 4
 $$ \overline{(\overline{A} \wedge B)} \wedge \overline{(\overline{B} \wedge A)} $$
 
-![](/images/homework/N4.png)
+![](/images/homework/№4.png)
 ### Задание 5
 ![](/images/homework/№5.png)
