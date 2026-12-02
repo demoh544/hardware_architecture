@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "homework.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "homework"
             }
           }
         ]
@@ -119,7 +119,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "homework.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -138,7 +138,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "homework.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -181,7 +181,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "homework.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,6 +210,7 @@
   },
   "active": "162eb8ab94c07ebe",
   "lastOpenFiles": [
+    "README.md",
     "homework.md",
     "images/homework/excel2.png",
     "images/homework/excel1.png",
@@ -221,7 +222,6 @@
     "images/homework/excel6.png",
     "images/homework/excel5.png",
     "images/homework/excel4.png",
-    "images/homework/excel3.png",
-    "README.md"
+    "images/homework/excel3.png"
   ]
 }
