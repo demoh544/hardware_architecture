@@ -5,5 +5,5 @@
 #### Домашние задание
 - [Домашнее задание №1](/homework/homework1.md)
 #### Мои конспекты
-- [Основа булевой алгебры](/notes/bulean_algebra.md)
-- [Таблици истинности](/notes/truth_table.md)
+- [Первая тема](/notes/notes1.md)
+- [Вторая тема](/notes/notes2.md)
