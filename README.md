@@ -4,6 +4,7 @@
 
 #### Домашние задание
 - [Домашнее задание №1](/homework/homework1.md)
+- [Домашнее задание №2](/homework/homework2.md)
 #### Мои конспекты
 - [Первая тема](/notes/notes1.md)
 - [Вторая тема](/notes/notes2.md)
